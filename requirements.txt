@@ -1,0 +1,5 @@
+vllm==0.35.0
+flashinfer-python==0.7.6.post1
+transformers==5.25.1
+soundfile
+rapidfuzz

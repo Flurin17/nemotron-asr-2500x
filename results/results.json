@@ -1,0 +1,277 @@
+{
+ "hardware": "1x NVIDIA RTX PRO 6000 Blackwell Server Edition 96 GB, 600 W, graphics clock pinned to 2430 MHz, driver 580.196.07 with CUDA 13.4 forward-compat libraries",
+ "software": {
+  "vllm": "0.35.0",
+  "torch": "2.14.0+cu130",
+  "flashinfer-python": "0.7.6.post1",
+  "triton": "3.8.0",
+  "transformers": "5.25.1",
+  "python": "3.13"
+ },
+ "one_hour_file": [
+  {
+   "run": "61 min TV debate, segments 10-15s",
+   "audio_s": 3662.0,
+   "warmup_s": [
+    2.776
+   ],
+   "gen_s": [
+    1.453,
+    1.464,
+    1.453,
+    1.457,
+    1.453,
+    1.463,
+    1.467,
+    1.458,
+    1.452,
+    1.436,
+    1.458,
+    1.46,
+    1.452,
+    1.452,
+    1.449,
+    1.443,
+    1.466,
+    1.463,
+    1.459,
+    1.445
+   ],
+   "median_s": 1.455,
+   "median_rtfx": 2517,
+   "best_s": 1.436,
+   "best_rtfx": 2550,
+   "median_e2e_s": 2.193,
+   "segments": 292,
+   "truncated": 0
+  },
+  {
+   "run": "61 min TV debate, segments 13-20s",
+   "audio_s": 3662.0,
+   "warmup_s": [
+    1.84
+   ],
+   "gen_s": [
+    1.506,
+    1.503,
+    1.505,
+    1.512,
+    1.546,
+    1.528,
+    1.522,
+    1.503,
+    1.506,
+    1.494,
+    1.551,
+    1.513,
+    1.535,
+    1.512,
+    1.542,
+    1.515,
+    1.534,
+    1.552,
+    1.506,
+    1.525
+   ],
+   "median_s": 1.514,
+   "median_rtfx": 2419,
+   "best_s": 1.494,
+   "best_rtfx": 2451,
+   "median_e2e_s": 2.247,
+   "segments": 220,
+   "truncated": 0
+  },
+  {
+   "run": "61 min TV debate, segments 20-30s",
+   "audio_s": 3662.0,
+   "warmup_s": [
+    1.977
+   ],
+   "gen_s": [
+    1.668,
+    1.697,
+    1.647,
+    1.626,
+    1.649,
+    1.639,
+    1.646,
+    1.711,
+    1.643,
+    1.644,
+    1.643,
+    1.63,
+    1.625,
+    1.653,
+    1.634,
+    1.654,
+    1.62,
+    1.644,
+    1.633,
+    1.642
+   ],
+   "median_s": 1.643,
+   "median_rtfx": 2228,
+   "best_s": 1.62,
+   "best_rtfx": 2261,
+   "median_e2e_s": 2.378,
+   "segments": 148,
+   "truncated": 0
+  }
+ ],
+ "asgdts_test_set": [
+  {
+   "run": "ASGDTS, all 5,750 clips (12.7 h)",
+   "audio_s": 45786.2,
+   "warmup_s": [
+    18.59
+   ],
+   "gen_s": [
+    15.44,
+    14.48,
+    14.37,
+    14.13,
+    14.16
+   ],
+   "median_s": 14.37,
+   "median_rtfx": 3186,
+   "best_s": 14.13,
+   "best_rtfx": 3240,
+   "clips": 5750,
+   "wer": [
+    17.659,
+    17.608,
+    17.615,
+    17.613,
+    17.493,
+    17.576
+   ],
+   "mean_wer": 17.594
+  }
+ ],
+ "ablation_10_15s": [
+  {
+   "run": "stock decoder kernels",
+   "audio_s": 3662.0,
+   "warmup_s": [
+    2.316
+   ],
+   "gen_s": [
+    1.63,
+    1.653,
+    1.638,
+    1.658,
+    1.635,
+    1.616,
+    1.625,
+    1.617,
+    1.72,
+    1.608,
+    1.638,
+    1.647,
+    1.608,
+    1.619,
+    1.636
+   ],
+   "median_s": 1.635,
+   "median_rtfx": 2240,
+   "best_s": 1.608,
+   "best_rtfx": 2277,
+   "median_e2e_s": 2.357,
+   "segments": 292,
+   "truncated": 0
+  },
+  {
+   "run": "+ ssd",
+   "audio_s": 3662.0,
+   "warmup_s": [
+    2.915
+   ],
+   "gen_s": [
+    1.536,
+    1.549,
+    1.551,
+    1.551,
+    1.522,
+    1.536,
+    1.572,
+    1.531,
+    1.511,
+    1.539,
+    1.534,
+    1.523,
+    1.53,
+    1.536,
+    1.547
+   ],
+   "median_s": 1.536,
+   "median_rtfx": 2384,
+   "best_s": 1.511,
+   "best_rtfx": 2424,
+   "median_e2e_s": 2.27,
+   "segments": 292,
+   "truncated": 0
+  },
+  {
+   "run": "+ ssd, gate",
+   "audio_s": 3662.0,
+   "warmup_s": [
+    2.715
+   ],
+   "gen_s": [
+    1.497,
+    1.494,
+    1.485,
+    1.517,
+    1.47,
+    1.498,
+    1.495,
+    1.476,
+    1.488,
+    1.524,
+    1.482,
+    1.486,
+    1.477,
+    1.48,
+    1.47
+   ],
+   "median_s": 1.486,
+   "median_rtfx": 2464,
+   "best_s": 1.47,
+   "best_rtfx": 2491,
+   "median_e2e_s": 2.208,
+   "segments": 292,
+   "truncated": 0
+  },
+  {
+   "run": "+ ssd, gate, attention",
+   "audio_s": 3662.0,
+   "warmup_s": [
+    1.976
+   ],
+   "gen_s": [
+    1.461,
+    1.486,
+    1.593,
+    1.437,
+    1.474,
+    1.455,
+    1.465,
+    1.435,
+    1.458,
+    1.457,
+    1.453,
+    1.471,
+    1.444,
+    1.446,
+    1.425
+   ],
+   "median_s": 1.457,
+   "median_rtfx": 2513,
+   "best_s": 1.425,
+   "best_rtfx": 2570,
+   "median_e2e_s": 2.171,
+   "segments": 292,
+   "truncated": 0
+  }
+ ]
+}
